@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="format-detection" content="telephone=no,address=no,email=no,date=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>voice軍団 official site｜ゲームを音楽に変える Game Music Channel</title>
+<meta name="claude:search" content="voice軍団（VOICE GUNDAN）の公式サイト。レトロなブラウン管テレビとゲーム機の3D。カセットを選んで差し込むと、お知らせ・アルバム・映像・メンバー・依頼フォームが開く。">
+<meta name="description" content="“ゲームを音楽に変える” Game Music Channel「VOICE GUNDAN（voice軍団）」の公式サイト。オリジナルソング、替え歌、カバー、アルバム「IMAGE」シリーズのリリース情報、映像、メンバー紹介。">
+<link rel="canonical" href="https://voicegundan.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#ece4d2">
+<link rel="icon" href="/favicon.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="voice軍団 official site">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://voicegundan.com/">
+<meta property="og:title" content="voice軍団 official site｜ゲームを音楽に変える">
+<meta property="og:description" content="“ゲームを音楽に変える” Game Music Channel「VOICE GUNDAN」の公式サイト。">
+<meta property="og:image" content="https://voicegundan.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voicegundan.com/og.png">
+<meta name="twitter:site" content="@voicegundan">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"voice軍団","alternateName":["VOICE GUNDAN","ボイス軍団"],"url":"https://voicegundan.com/","description":"“ゲームを音楽に変える”を軸に活動する Game Music Channel。オリジナルソング、替え歌、カバーなどを発表。","genre":["Game Music","J-Pop"],"recordLabel":{"@type":"Organization","name":"ASOVEAT"},"sameAs":["https://www.youtube.com/@voicegundan","https://twitter.com/voicegundan","https://www.tiktok.com/@voicegundan","https://suzuri.jp/voicegundan","https://www.tunecore.co.jp/artists/voicegundan"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  遊び心のあるレトロ。80〜90年代の家庭用ゲーム機とブラウン管を、いまの感覚で上品に
+   IDEA   ゲーム機にカセットを差すと、テレビに音楽が映る＝「ゲームを音楽に変える」
+   PICTURE 3Dのブラウン管テレビ＋ゲーム機。手前に5本のカセット（NEWS／MUSIC／VIDEO／CREW／CONTACT）
+   COLOUR 生成りの紙 #ece4d2、墨 #1b1a1f、ロゴのマゼンタ #e2307f、IMAGE AP のミント #3fd8a0
+   TYPE   Dela Gothic One（ロゴ・見出し）＋ DotGothic16（ゲーム画面の文字）＋ Zen Kaku Gothic New（本文）
+   LAYOUT 画面はスクロールしない。横画面はテレビ中央・カセットは手前に一列、縦画面はカセット2段。中身はゲームのウィンドウ風 */
+:root{color-scheme:light;--bg:#ece4d2;--paper:#f6f1e4;--ink:#1b1a1f;--dim:#6d675c;--mg:#e2307f;--mint:#3fd8a0}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif;overflow:hidden;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(circle at 50% 42%,#f7f1e3 0,#ece4d2 55%,#dccfb5 100%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:7;opacity:.55;mix-blend-mode:multiply;background-image:radial-gradient(#00000016 .6px,transparent .7px);background-size:4px 4px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible{outline:2px solid var(--mg);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;z-index:1}
+#boot{position:fixed;inset:0;z-index:2;display:grid;place-items:center;font:16px "DotGothic16",monospace;letter-spacing:.2em;transition:opacity .8s;pointer-events:none}
+header{position:fixed;top:0;left:0;right:0;height:calc(env(safe-area-inset-top) + 78px);z-index:5;pointer-events:none}
+.mark{position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 14px);transform:translateX(-50%);pointer-events:auto;min-height:40px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);font:400 15px/1 "Dela Gothic One",sans-serif;letter-spacing:.02em;white-space:nowrap;box-shadow:3px 3px 0 var(--ink)}
+.mark i{font-style:normal;color:var(--mg)}
+.pad{position:absolute;left:14px;top:calc(env(safe-area-inset-top) + 8px);width:104px;height:66px;pointer-events:none}
+.gb{position:absolute;pointer-events:auto;display:grid;justify-items:center;gap:3px;width:52px}
+.gb span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:2px solid var(--ink);font:400 15px/1 "Dela Gothic One",sans-serif;box-shadow:0 3px 0 var(--ink);transition:transform .1s,box-shadow .1s,background .2s}
+.gb:active span{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
+.gb small{font:11px/1 "DotGothic16",monospace;letter-spacing:.06em;white-space:nowrap}
+#snd{left:0;top:18px}
+#snd span{background:var(--paper)}
+#snd[aria-pressed=true] span{background:var(--mint);box-shadow:0 3px 0 var(--ink),0 0 0 4px #3fd8a055}
+#about{left:52px;top:0}
+#about span{background:var(--mg);color:#fff}
+@media (max-width:440px){.mark{left:auto;right:14px;transform:none}}
+#hint{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 20px);z-index:3;text-align:center;font:15px/1.4 "DotGothic16",monospace;letter-spacing:.14em;transition:opacity .5s;pointer-events:none}
+#hint::before{content:"▶ ";color:var(--mg);animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+#panel{position:fixed;z-index:6;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 12px);height:calc(60svh - 12px);display:flex;flex-direction:column;background:var(--paper);border:3px solid var(--ink);border-radius:10px;box-shadow:6px 6px 0 var(--ink);transform:translateY(calc(100% + 40px));transition:transform .55s cubic-bezier(.3,1.25,.4,1);overflow:hidden}
+#panel.on{transform:none}
+@media (min-aspect-ratio:1/1) and (min-width:700px){#panel{left:auto;top:calc(env(safe-area-inset-top) + 72px);bottom:24px;right:24px;width:min(500px,44vw);height:auto;transform:translateX(calc(100% + 60px))}}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 6px 0 14px;min-height:48px;background:var(--ink);color:var(--paper);font:15px/1 "DotGothic16",monospace;letter-spacing:.1em;flex:none}
+.bar b{font-weight:400}
+.bar b i{font-style:normal;color:var(--mint)}
+#close{min-height:38px;padding:0 12px;border-radius:6px;background:var(--mg);color:#fff;font:14px/1 "DotGothic16",monospace;letter-spacing:.08em}
+.body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:20px 20px 32px}
+.body h2{margin:0 0 4px;font:400 clamp(26px,6.4vw,34px)/1.2 "Dela Gothic One",sans-serif}
+.body p{margin:12px 0 18px;max-width:34em}
+.dot{font:13px/1.5 "DotGothic16",monospace;color:var(--dim);letter-spacing:.06em}
+.nl{list-style:none;padding:0;margin:16px 0;border-top:2px solid var(--ink)}
+.nl li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:13px 0;border-bottom:1px dashed #1b1a1f55}
+.nl time{font:14px/1.7 "DotGothic16",monospace;color:var(--mg)}
+.nl b{font-size:15px;line-height:1.7}
+.nl a{color:inherit;text-decoration-color:var(--mg);text-decoration-thickness:2px;text-underline-offset:3px}
+.rg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;margin-top:6px}
+.rc{display:grid;gap:3px;align-content:start}
+.jk{position:relative;display:block;aspect-ratio:1;border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:#ddd;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;margin-bottom:6px}
+.jk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.jk:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--mg)}
+.rc .tt{font:400 17px/1.3 "Dela Gothic One",sans-serif}
+.rc .lk{display:flex;flex-wrap:wrap;gap:2px 14px}
+.rc .lk a,.rc .lk button{font:14px/1 "DotGothic16",monospace;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--mg);padding:8px 0 4px}
+.tl{list-style:none;margin:6px 0 0;padding:0;font:13px/1.8 "DotGothic16",monospace;counter-reset:t}
+.tl li{counter-increment:t}
+.tl li::before{content:counter(t,decimal-leading-zero) " ";color:var(--mg)}
+.vg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin-top:6px}
+.vc{display:grid;gap:4px;color:inherit;text-decoration:none;align-content:start}
+.vc .th{position:relative;aspect-ratio:4/3;border:2px solid var(--ink);border-radius:14px/12px;overflow:hidden;background:#222;box-shadow:4px 4px 0 var(--ink)}
+.vc .th img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) contrast(1.05)}
+.vc .th::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 2px,#0000002e 2px 3px)}
+.vc .th i{position:absolute;left:8px;bottom:6px;z-index:1;font:12px/1 "DotGothic16",monospace;font-style:normal;color:#fff;background:var(--mg);padding:3px 6px;border-radius:3px}
+.vc b{font-size:14px;line-height:1.45;margin-top:6px}
+.vc span{font:12px/1.4 "DotGothic16",monospace;color:var(--dim)}
+.cw{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cw a{display:grid;gap:2px;padding:12px 12px 10px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:inherit;text-decoration:none;box-shadow:3px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.cw a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--mg)}
+.cw span{font:12px/1 "DotGothic16",monospace;color:var(--mg)}
+.cw b{font:400 18px/1.3 "Dela Gothic One",sans-serif}
+.cw em{font:12px/1 "DotGothic16",monospace;font-style:normal;color:var(--dim)}
+.rows{list-style:none;padding:0;margin:16px 0;border-top:2px solid var(--ink)}
+.rows li{display:grid;gap:2px;padding:12px 0;border-bottom:1px dashed #1b1a1f55}
+.rows b{font:13px/1.4 "DotGothic16",monospace;color:var(--mg)}
+.rows a{color:inherit}
+.sns{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.sns a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font:14px/1 "DotGothic16",monospace;box-shadow:3px 3px 0 var(--ink)}
+.sns a:hover{background:var(--mint)}
+.fl{display:grid;gap:6px;margin:0 0 14px;font:14px/1.4 "DotGothic16",monospace}
+.fl input,.fl select,.fl textarea{font:16px/1.5 "Zen Kaku Gothic New",sans-serif;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:6px;padding:10px 12px;min-height:46px;width:100%}
+.fl input:focus,.fl select:focus,.fl textarea:focus{outline:none;box-shadow:3px 3px 0 var(--mg)}
+.rq{margin-left:8px;font-size:12px;color:#fff;background:var(--mg);border-radius:3px;padding:1px 5px}
+.ferr{color:#c4125f;font-size:14px;min-height:1em;margin:0 0 10px}
+.more{display:inline-flex;align-items:center;min-height:48px;margin-top:20px;padding:0 22px;border:2px solid var(--ink);border-radius:999px;background:var(--mg);color:#fff;font:16px/1 "DotGothic16",monospace;letter-spacing:.08em;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.more:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.more.w{background:#fff;color:var(--ink)}
+.more:disabled{opacity:.6;cursor:wait}
+.clear{text-align:center;padding-top:8px}
+.cl{display:grid;justify-items:center;margin:6px 0 4px;font:400 clamp(40px,12vw,58px)/1.02 "Dela Gothic One",sans-serif;letter-spacing:.02em}
+.cl span{display:block;animation:pop .7s cubic-bezier(.3,1.6,.5,1) both}
+.cl span+span{color:var(--mg);animation-delay:.15s;text-shadow:3px 3px 0 var(--ink)}
+@keyframes pop{0%{transform:scale(.2) translateY(20px);opacity:0}100%{transform:none;opacity:1}}
+.clear .rows{text-align:left}
+section.done>.dot,section.done>h2,section.done>p{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:24px">voice軍団（VOICE GUNDAN）は“ゲームを音楽に変える” Game Music Channel です。このサイトは JavaScript を有効にしてご覧ください。</p></noscript>
+<canvas id="gl" aria-label="ブラウン管テレビとゲーム機の3D"></canvas>
+<div id="boot">NOW LOADING...</div>
+<header>
+  <div class="pad">
+    <button class="gb" id="snd" aria-pressed="false" aria-label="音のオンとオフ"><span>B</span><small id="sndL">音 OFF</small></button>
+    <button class="gb" id="about" aria-label="ABOUT を開く"><span>A</span><small>ABOUT</small></button>
+  </div>
+  <button class="mark" id="home" aria-label="カセット選択に戻る">VOICE <i>GUNDAN</i></button>
+</header>
+<div id="hint">画面をタップしてスタート</div>
+
+<aside id="panel" aria-hidden="true">
+  <div class="bar"><b id="ptitle">MUSIC</b><button id="close">× もどる</button></div>
+  <div class="body" id="pbody">
+  <section data-p="0" hidden>
+    <span class="dot">CASSETTE 01 ／ NEWS</span>
+    <h2>お知らせ</h2>
+    <ul class="nl">
+      <li><time>2025.10.25</time><b>「IMAGE LG」が iTunes トップアルバム J-Pop 23位にランクイン</b></li>
+      <li><time>2025.10.25</time><b>5th Album「IMAGE LG」<a href="https://lnk.to/imagelg" target="_blank" rel="noopener">リリース</a></b></li>
+      <li><time>2025.01.30</time><b>voice軍団 再始動。新Crewを<a href="https://forms.gle/yiH9Hbi1hRriWkc88" target="_blank" rel="noopener">募集</a></b></li>
+      <li><time>2022.08.02</time><b>音楽WEBメディア muevo にてインタビュー記事が公開</b></li>
+      <li><time>2022.04.15</time><b>「IMAGE EX」が iTunes トップアルバム J-Pop 28位にランクイン</b></li>
+      <li><time>2022.04.15</time><b>4th Album「IMAGE EX」リリース</b></li>
+      <li><time>2022.01.03</time><b>voice軍団 第一弾 LINEスタンプ発売</b></li>
+      <li><time>2021.05.17</time><b>「IMAGE AP」が Apple Music トップアルバム 香港 87位、iTunes トップアルバム J-Pop 49位にランクイン</b></li>
+    </ul>
+  </section>
+  <section data-p="1" hidden>
+    <span class="dot">CASSETTE 02 ／ MUSIC</span>
+    <h2>アルバム</h2>
+    <p>ジャケットを押すと配信ページが開きます。</p>
+    <div class="rg" id="rlGrid"></div>
+    <a class="more w" href="https://www.tunecore.co.jp/artists/voicegundan" target="_blank" rel="noopener">すべての配信作品 ↗</a>
+  </section>
+  <section data-p="2" hidden>
+    <span class="dot">CASSETTE 03 ／ VIDEO</span>
+    <h2>映像</h2>
+    <p>押すと YouTube が開きます。</p>
+    <div class="vg" id="vGrid"></div>
+    <a class="more" href="https://www.youtube.com/@voicegundan" target="_blank" rel="noopener">YouTubeチャンネル ↗</a>
+  </section>
+  <section data-p="3" hidden>
+    <span class="dot">CASSETTE 04 ／ CREW</span>
+    <h2>メンバー</h2>
+    <p>音楽クリエイター、アートディレクター、VTuber、映像ディレクター、元メジャーシンガー、プロダーツ選手。ジャンルも肩書きもばらばらな10人です。</p>
+    <ul class="cw" id="crew"></ul>
+  </section>
+  <section data-p="4" hidden>
+    <span class="dot">CASSETTE 05 ／ CONTACT</span>
+    <h2>お仕事のご依頼</h2>
+    <p>楽曲制作、歌詞制作、映像制作、ゲームとのタイアップなどのご依頼を受け付けています。</p>
+    <form id="cf" novalidate>
+      <label class="fl">ご依頼の種類
+        <select id="cfTo"><option>楽曲制作</option><option>歌詞制作</option><option>映像制作</option><option>タイアップ・コラボ</option><option>その他</option></select></label>
+      <label class="fl">会社名<input id="cfCo" autocomplete="organization" placeholder="任意"></label>
+      <label class="fl"><span>担当者名<span class="rq">必須</span></span><input id="cfName" autocomplete="name" required></label>
+      <label class="fl"><span>メールアドレス<span class="rq">必須</span></span><input id="cfMail" type="email" autocomplete="email" inputmode="email" required></label>
+      <label class="fl"><span>内容<span class="rq">必須</span></span><textarea id="cfBody" rows="6" required placeholder="ご依頼内容・ご予算・ご希望の時期など"></textarea></label>
+      <input type="text" id="cfHp" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <p class="ferr" id="cfErr" role="alert"></p>
+      <button class="more" type="submit">送信する</button>
+    </form>
+    <div id="cfDone" class="clear" hidden>
+      <div class="cl"><span>STAGE</span><span>CLEAR!</span></div>
+      <p>ご依頼を受け付けました。内容を確認のうえ、担当より折り返しご連絡します。</p>
+      <ul class="rows" id="cfRes"></ul>
+      <button class="more" type="button" id="cfBack">メニューにもどる</button>
+    </div>
+  </section>
+  <section data-p="7" hidden>
+    <span class="dot">ABOUT</span>
+    <h2>VOICE GUNDAN</h2>
+    <p>“ゲームを音楽に変える”を根っこに活動する Game Music Channel。枠にとらわれないジャンルで、オリジナルソングから替え歌、カバーまで幅広く届けています。</p>
+    <ul class="rows">
+      <li><b>名称</b>voice軍団（VOICE GUNDAN）</li>
+      <li><b>レーベル</b>ASOVEAT</li>
+      <li><b>運営</b><span>ASOVIVA Group.（<a href="https://asoviva.online/" target="_blank" rel="noopener">asoviva.online</a>）</span></li>
+    </ul>
+    <div class="sns">
+      <a href="https://www.youtube.com/@voicegundan" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://twitter.com/voicegundan" target="_blank" rel="noopener">X</a>
+      <a href="https://www.tiktok.com/@voicegundan" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://suzuri.jp/voicegundan" target="_blank" rel="noopener">SUZURI（グッズ）</a>
+      <a href="https://www.tunecore.co.jp/artists/voicegundan" target="_blank" rel="noopener">配信一覧</a>
+    </div>
+    <button class="more" data-go="4">お仕事のご依頼</button>
+  </section>
+  </div>
+</aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const boot=document.getElementById('boot');
+if(typeof THREE==='undefined'){boot.textContent='3D表示を読み込めませんでした'}else{start()}
+
+async function start(){
+  try{await Promise.race([Promise.all([document.fonts.load('400 40px "Dela Gothic One"','VOICE GUNDAN'),document.fonts.load('16px DotGothic16','カセットをえらんでね')]),new Promise(r=>setTimeout(r,2500))])}catch(e){}
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const C={ink:0x1b1a1f,mg:0xe2307f,mint:0x3fd8a0,paper:0xf6f1e4,cream:0xe9dfc8,grey:0x8a8f99};
+  const SEC=[
+    {k:'NEWS',j:'お知らせ',c:C.ink,lab:'#f6f1e4',acc:'#e2307f'},
+    {k:'MUSIC',j:'アルバム',c:C.mg,lab:'#f6f1e4',acc:'#1b1a1f'},
+    {k:'VIDEO',j:'映像',c:C.paper,lab:'#1b1a1f',acc:'#3fd8a0'},
+    {k:'CREW',j:'メンバー',c:C.mint,lab:'#f6f1e4',acc:'#e2307f'},
+    {k:'CONTACT',j:'ご依頼',c:C.grey,lab:'#f6f1e4',acc:'#e2307f'}
+  ];
+
+  // ── レンダラー・ライト
+  const cvs=document.getElementById('gl');
+  const renderer=new THREE.WebGLRenderer({canvas:cvs,antialias:true,alpha:true});
+  renderer.setClearColor(0x000000,0);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(34,1,.1,200);
+  scene.add(new THREE.HemisphereLight(0xfff8ec,0xb9ab90,.95));
+  const sun=new THREE.DirectionalLight(0xffffff,.85);sun.position.set(-5,9,7);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+  Object.assign(sun.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:1,far:30});sun.shadow.radius=6;scene.add(sun);
+  const world=new THREE.Group();world.rotation.x=.3;scene.add(world);
+  const std=(c,r=.55,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+  function rr(w,h,r){const s=new THREE.Shape(),x=-w/2,y=-h/2;s.moveTo(x+r,y);s.lineTo(x+w-r,y);s.quadraticCurveTo(x+w,y,x+w,y+r);s.lineTo(x+w,y+h-r);s.quadraticCurveTo(x+w,y+h,x+w-r,y+h);s.lineTo(x+r,y+h);s.quadraticCurveTo(x,y+h,x,y+h-r);s.lineTo(x,y+r);s.quadraticCurveTo(x,y,x+r,y);return s}
+  function slab(w,h,d,r,mat,bev=.06){const g=new THREE.ExtrudeGeometry(rr(w-bev*2,h-bev*2,Math.max(.01,r-bev)),{depth:d-bev*2,bevelEnabled:true,bevelThickness:bev,bevelSize:bev,bevelSegments:4,curveSegments:10});g.translate(0,0,-(d-bev*2)/2);const m=new THREE.Mesh(g,mat);m.castShadow=m.receiveShadow=true;return m}
+  const FLOOR=-1.6;
+  const floor=new THREE.Mesh(new THREE.PlaneGeometry(60,60),new THREE.ShadowMaterial({opacity:.16,depthWrite:false}));floor.rotation.x=-Math.PI/2;floor.position.y=FLOOR;floor.receiveShadow=true;world.add(floor);
+
+  // ── ブラウン管テレビ
+  const tv=new THREE.Group();world.add(tv);tv.position.y=.55;
+  tv.add(slab(3.8,2.8,2.1,.38,std(C.ink,.42)));
+  const face=slab(3.5,2.5,.12,.3,std(0x2a2830,.5),.03);face.position.z=1.06;tv.add(face);
+  const bez=slab(2.62,2.02,.1,.32,std(0x0e0d11,.35),.03);bez.position.set(-.38,0,1.12);tv.add(bez);
+  const scr=document.createElement('canvas');scr.width=320;scr.height=240;const sx=scr.getContext('2d');sx.imageSmoothingEnabled=false;
+  const stex=new THREE.CanvasTexture(scr);stex.magFilter=THREE.NearestFilter;stex.minFilter=THREE.LinearFilter;stex.generateMipmaps=false;stex.encoding=THREE.sRGBEncoding;
+  const sg=new THREE.PlaneGeometry(2.36,1.77,16,12);{const p=sg.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i);p.setZ(i,.09-(x*x*.022+y*y*.04))}sg.computeVertexNormals()}
+  const screen=new THREE.Mesh(sg,new THREE.MeshBasicMaterial({map:stex,toneMapped:false}));screen.position.set(-.38,0,1.14);tv.add(screen);
+  const glass=new THREE.Mesh(sg,new THREE.MeshStandardMaterial({color:0xffffff,transparent:true,opacity:.07,roughness:.05,metalness:.6}));glass.position.set(-.38,0,1.16);tv.add(glass);
+  const knobs=[];[.55,-.05].forEach((y,i)=>{const k=new THREE.Mesh(new THREE.CylinderGeometry(.19,.21,.16,28),std(i?C.cream:C.mg,.35));k.rotation.x=Math.PI/2;k.position.set(1.38,y,1.18);k.castShadow=true;tv.add(k);knobs.push(k);
+    const n=new THREE.Mesh(new THREE.BoxGeometry(.035,.02,.17),std(C.ink));n.position.set(0,.09,.07);k.add(n)});
+  for(let i=0;i<5;i++){const g=new THREE.Mesh(new THREE.BoxGeometry(.44,.035,.02),std(0x0e0d11,.6));g.position.set(1.38,-.5-i*.1,1.13);tv.add(g)}
+  const led=new THREE.Mesh(new THREE.SphereGeometry(.035,12,8),new THREE.MeshBasicMaterial({color:C.mint}));led.position.set(1.62,.95,1.13);tv.add(led);
+  const ant=new THREE.Group();ant.position.set(.2,1.38,0);tv.add(ant);
+  const antBase=new THREE.Mesh(new THREE.SphereGeometry(.2,20,12,0,Math.PI*2,0,Math.PI/2),std(C.cream,.4));antBase.castShadow=true;ant.add(antBase);
+  const rods=[-1,1].map(s=>{const g=new THREE.Group();g.rotation.z=s*.48;ant.add(g);const r=new THREE.Mesh(new THREE.CylinderGeometry(.018,.025,1.6,8),std(0xbfc3c9,.25,.8));r.position.y=.8;r.castShadow=true;g.add(r);const b=new THREE.Mesh(new THREE.SphereGeometry(.05,12,8),std(C.mg,.4));b.position.y=1.62;g.add(b);return g});
+  [[-1.45,-.75],[1.45,-.75],[-1.45,.75],[1.45,.75]].forEach(([x,z])=>{const l=new THREE.Mesh(new THREE.CylinderGeometry(.06,.035,.85,10),std(C.cream,.5));l.position.set(x,-1.72,z);l.rotation.z=x>0?-.12:.12;l.castShadow=true;tv.add(l)});
+
+  // ── ゲーム機（カセットの差し込み口つき）
+  const con=new THREE.Group();world.add(con);con.position.set(0,FLOOR,2.35);
+  const cbody=slab(2.7,1.5,.5,.14,std(C.paper,.6),.05);cbody.rotation.x=-Math.PI/2;cbody.position.y=.25;con.add(cbody);
+  const stripe=new THREE.Mesh(new THREE.BoxGeometry(2.72,.06,1.52),std(C.mg,.5));stripe.position.y=.12;con.add(stripe);
+  const slot=new THREE.Mesh(new THREE.BoxGeometry(1.22,.04,.3),std(0x0e0d11,.8));slot.position.set(0,.51,-.15);con.add(slot);
+  [-.9,.9].forEach(x=>{const b=new THREE.Mesh(new THREE.BoxGeometry(.42,.1,.2),std(C.ink,.5));b.position.set(x,.52,.45);b.castShadow=true;con.add(b)});
+  const pled=new THREE.Mesh(new THREE.BoxGeometry(.12,.04,.03),new THREE.MeshBasicMaterial({color:0x55504a}));pled.position.set(-1.1,.3,.76);con.add(pled);
+  const SLOT=new THREE.Vector3(0,FLOOR+.51,2.2);
+
+  // ── カセット
+  function cartShape(){const w=1.1,h=1.25,s=new THREE.Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2-.14);s.lineTo(w/2-.14,h/2);s.lineTo(-w/2+.14,h/2);s.lineTo(-w/2,h/2-.14);s.closePath();return s}
+  const cartGeo=new THREE.ExtrudeGeometry(cartShape(),{depth:.16,bevelEnabled:true,bevelThickness:.03,bevelSize:.03,bevelSegments:2});cartGeo.translate(0,0,-.08);
+  function labelTex(s,i){const c=document.createElement('canvas');c.width=256;c.height=232;const x=c.getContext('2d');
+    const dark=s.lab==='#1b1a1f';
+    x.fillStyle=s.lab;x.fillRect(0,0,256,232);
+    x.fillStyle=s.acc;x.fillRect(0,0,256,46);x.fillStyle=s.acc==='#1b1a1f'?'#f6f1e4':'#fff';x.font='22px DotGothic16, monospace';x.textBaseline='middle';x.fillText('VG-0'+(i+1),14,24);x.textAlign='right';x.fillText('voice軍団',242,24);
+    x.textAlign='left';x.fillStyle=dark?'#f6f1e4':'#1b1a1f';
+    x.font=(s.k.length>5?44:58)+'px "Dela Gothic One", sans-serif';x.fillText(s.k,14,112);
+    x.font='26px DotGothic16, monospace';x.fillStyle=dark?'#3fd8a0':'#e2307f';x.fillText(s.j,16,168);
+    for(let k=0;k<8;k++){x.fillStyle=k%2?s.acc:(dark?'#f6f1e4':'#1b1a1f');x.fillRect(14+k*14,200,10,14)}
+    const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t}
+  const carts=SEC.map((s,i)=>{
+    const g=new THREE.Group();const m=new THREE.Mesh(cartGeo,std(s.c,.5));m.castShadow=true;m.receiveShadow=true;g.add(m);
+    const lab=new THREE.Mesh(new THREE.PlaneGeometry(.86,.78),new THREE.MeshStandardMaterial({map:labelTex(s,i),roughness:.7}));lab.position.set(0,-.06,.115);g.add(lab);
+    for(let k=0;k<4;k++){const r=new THREE.Mesh(new THREE.BoxGeometry(.86,.025,.02),std(s.c,.5));r.position.set(0,.47-k*.045,.11);g.add(r)}
+    g.traverse(o=>o.userData.k=i);world.add(g);
+    return {g,i,home:new THREE.Vector3(),ins:0,hov:0,ph:Math.random()*6,init:false,sc:1};
+  });
+
+  // ── 配置とカメラ（見せたい物の外枠が、画面の決めた範囲にちょうど入る位置へ）
+  let port=false;
+  function layout(){
+    port=innerWidth/innerHeight<.9;
+    carts.forEach((c,i)=>{c.sc=port?.94:1;c.g.scale.setScalar(c.sc);
+      if(port){const r2=i>=3;c.home.set(r2?(i-3.5)*1.34:(i-1)*1.34,FLOOR+.66*c.sc-(r2?1.6:0),r2?4.8:4.5)}
+      else c.home.set((i-2)*1.4,FLOOR+.66,4.6)});
+  }
+  const box=new THREE.Box3(),bc=new THREE.Vector3(),bs=new THREE.Vector3();
+  function fit(b,fx0,fx1,fy0,fy1,pad){
+    b.getCenter(bc);b.getSize(bs);
+    const tn=Math.tan(camera.fov*Math.PI/360),asp=camera.aspect;
+    const d=Math.max(bs.y*pad/((fy1-fy0)*2*tn),bs.x*pad/((fx1-fx0)*2*tn*asp));
+    const vh=2*tn*d,vw=vh*asp;
+    return new THREE.Vector3(bc.x-((fx0+fx1)/2-.5)*vw,bc.y+((fy0+fy1)/2-.5)*vh,bc.z+d);
+  }
+  // 遠近も含めて、見せたい点が全部その範囲に収まるよう数回で詰める
+  const tcam=new THREE.PerspectiveCamera(),pv=new THREE.Vector3(),PTS=[];
+  function keyPoints(){
+    PTS.length=0;const add=b=>{for(let i=0;i<8;i++)PTS.push(new THREE.Vector3(i&1?b.max.x:b.min.x,i&2?b.max.y:b.min.y,i&4?b.max.z:b.min.z))};
+    box.setFromObject(tv);add(box);box.setFromObject(con);add(box);
+    carts.forEach(c=>{const h=c.home.clone();box.min.set(h.x-.6*c.sc,h.y-.66*c.sc,h.z-.15).applyMatrix4(world.matrixWorld);box.max.set(h.x+.6*c.sc,h.y+.66*c.sc+.12,h.z+.15).applyMatrix4(world.matrixWorld);
+      const a=box.min.clone(),b=box.max.clone();box.min.copy(a).min(b);box.max.copy(a).max(b);add(box)});
+  }
+  function fitPts(fx0,fx1,fy0,fy1,pad){
+    box.makeEmpty();PTS.forEach(q=>box.expandByPoint(q));const p=fit(box,fx0,fx1,fy0,fy1,pad);const zc=box.getCenter(bc).z;
+    tcam.fov=camera.fov;tcam.aspect=camera.aspect;tcam.near=.1;tcam.far=200;tcam.updateProjectionMatrix();
+    const tn=Math.tan(camera.fov*Math.PI/360),rx0=fx0*2-1,rx1=fx1*2-1,ry0=1-fy1*2,ry1=1-fy0*2;
+    for(let it=0;it<6;it++){
+      tcam.position.copy(p);tcam.lookAt(p.x,p.y,p.z-10);tcam.updateMatrixWorld();
+      let x0=9,x1=-9,y0=9,y1=-9;PTS.forEach(q=>{pv.copy(q).project(tcam);x0=Math.min(x0,pv.x);x1=Math.max(x1,pv.x);y0=Math.min(y0,pv.y);y1=Math.max(y1,pv.y)});
+      const D=p.z-zc,sc=Math.max((x1-x0)*pad/(rx1-rx0),(y1-y0)*pad/(ry1-ry0));
+      p.x+=((x0+x1)/2-(rx0+rx1)/2)*tn*D*tcam.aspect;p.y+=((y0+y1)/2-(ry0+ry1)/2)*tn*D;p.z=zc+D*sc;
+    }
+    return p;
+  }
+  function camFor(s){
+    const top=(port?88:80)/innerHeight,bot=1-(port?64:60)/innerHeight;
+    if(s===0){PTS.length=0;box.setFromObject(screen);for(let i=0;i<8;i++)PTS.push(new THREE.Vector3(i&1?box.max.x:box.min.x,i&2?box.max.y:box.min.y,i&4?box.max.z:box.min.z));return fitPts(.04,.96,.14,.84,1.06)}
+    keyPoints();
+    if(s===3)return port?fitPts(.04,.96,top,.38,1.04):fitPts(.03,.52,top,bot,1.04);
+    return fitPts(.03,.97,top,bot,1.04);
+  }
+
+  // ── テレビ画面（320×240のドット絵）
+  let mode='off',modeT=0,secK=-1;
+  const noise=document.createElement('canvas');noise.width=160;noise.height=120;const nx=noise.getContext('2d'),nd=nx.createImageData(160,120);
+  function drawScreen(now){
+    const T=now/1000,x=sx,el=T-modeT;x.fillStyle='#0f0e14';x.fillRect(0,0,320,240);
+    if(mode==='noise'||(mode==='sec'&&el<.35)){for(let i=0;i<nd.data.length;i+=4){const v=Math.random()*255|0;nd.data[i]=nd.data[i+1]=nd.data[i+2]=v;nd.data[i+3]=255}nx.putImageData(nd,0,0);x.drawImage(noise,0,0,320,240)}
+    else if(mode==='title'||mode==='menu'){
+      const on=mode==='title'&&el<.6?Math.min(1,el/.6):1;
+      x.save();if(on<1){x.beginPath();x.rect(0,120-120*on*on,320,240*on*on+2);x.clip()}
+      const g=x.createLinearGradient(0,0,0,240);g.addColorStop(0,'#17121f');g.addColorStop(1,'#2a1430');x.fillStyle=g;x.fillRect(0,0,320,240);
+      x.strokeStyle='#e2307f55';x.lineWidth=1;for(let i=0;i<9;i++){const y=150+Math.pow(((i+(T*.6)%1)/9),2)*90;x.beginPath();x.moveTo(0,y|0);x.lineTo(320,y|0);x.stroke()}
+      for(let i=-8;i<=8;i++){x.beginPath();x.moveTo(160+i*9,150);x.lineTo(160+i*60,240);x.stroke()}
+      x.textAlign='center';x.textBaseline='middle';
+      const top=mode==='menu'?52:70;
+      x.font='34px "Dela Gothic One", sans-serif';x.fillStyle='#f6f1e4';x.fillText('VOICE',160,top-24);
+      x.fillStyle='#e2307f';x.fillText('GUNDAN',160,top+12);
+      x.font='16px DotGothic16, monospace';x.fillStyle='#3fd8a0';x.fillText('ゲームを、音楽に変える。',160,top+48);
+      for(let i=0;i<16;i++){const h=Math.max(2,(Math.sin(T*3.3+i*.7)*.5+.5)*(Math.cos(T*2.1+i*1.9)*.5+.5)*26+(snd?Math.random()*8:0));x.fillStyle=i%4===0?'#e2307f':'#f6f1e4';x.fillRect(96+i*8,top+100-h,6,h)}
+      if(Math.floor(T*1.6)%2===0){x.fillStyle='#f6f1e4';x.fillText(mode==='menu'?'カセットを えらんでね':'PRESS START',160,mode==='menu'?212:208)}
+      x.restore();
+    }
+    else if(mode==='send'){
+      x.fillStyle='#17121f';x.fillRect(0,0,320,240);x.textAlign='center';x.textBaseline='middle';
+      x.font='16px DotGothic16, monospace';x.fillStyle='#3fd8a0';x.fillText('NOW SENDING'+'.'.repeat(Math.floor(T*3)%4),160,104);
+      for(let i=0;i<5;i++){x.fillStyle=Math.floor(T*6)%5===i?'#e2307f':'#f6f1e4';x.fillRect(122+i*16,134,10,10)}
+    }
+    else if(mode==='clear'){
+      x.fillStyle='#17121f';x.fillRect(0,0,320,240);
+      for(let i=0;i<46;i++){const a=i*2.39996,sp=(el*60+i*7)%260;const px=160+Math.cos(a)*sp,py=110+Math.sin(a)*sp*.7+el*6;x.fillStyle=['#e2307f','#3fd8a0','#f6f1e4'][i%3];x.fillRect(px|0,py|0,4,4)}
+      x.textAlign='center';x.textBaseline='middle';const sc=Math.min(1,el*3);
+      x.font='38px "Dela Gothic One", sans-serif';x.fillStyle='#f6f1e4';x.fillText('STAGE',160,84-(1-sc)*40);
+      x.fillStyle='#e2307f';x.fillText('CLEAR!',160,128+(1-sc)*40);
+      if(Math.floor(T*1.6)%2===0){x.font='16px DotGothic16, monospace';x.fillStyle='#3fd8a0';x.fillText('ご依頼ありがとうございました',160,190)}
+    }
+    else if(mode==='sec'){
+      const s=SEC[secK]||{k:'ABOUT',j:'voice軍団について'};
+      x.fillStyle=secK===1?'#e2307f':'#17121f';x.fillRect(0,0,320,240);
+      x.textAlign='center';x.textBaseline='middle';x.font='40px "Dela Gothic One", sans-serif';x.fillStyle='#f6f1e4';x.fillText(s.k,160,92);
+      x.font='16px DotGothic16, monospace';x.fillStyle=secK===1?'#1b1a1f':'#3fd8a0';x.fillText(s.j,160,132);
+      const p=Math.max(0,Math.min(1,(el-.35)/.7));x.strokeStyle='#f6f1e4';x.lineWidth=2;x.strokeRect(80,166,160,14);x.fillStyle='#f6f1e4';for(let i=0;i<Math.floor(p*19);i++)x.fillRect(84+i*8,170,6,6);
+      x.fillText(p<1?'NOW LOADING':(Math.floor(T*1.6)%2?'▶ PLAYING':'▶'),160,204);
+    }
+    x.fillStyle='#00000040';for(let y=0;y<240;y+=3)x.fillRect(0,y,320,1);
+    const v=x.createRadialGradient(160,120,90,160,120,210);v.addColorStop(0,'#0000');v.addColorStop(1,'#000a');x.fillStyle=v;x.fillRect(0,0,320,240);
+    stex.needsUpdate=true;
+  }
+
+  // ── 音（矩形波のピコピコ）
+  let ac=null,snd=false;const sndBtn=document.getElementById('snd');
+  function tone(semi,at,len,vol,type){const o=ac.createOscillator(),g=ac.createGain();o.type=type||'square';o.frequency.value=440*Math.pow(2,(semi-9)/12);g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(vol,at+.005);g.gain.exponentialRampToValueAtTime(.0001,at+len);o.connect(g).connect(ac.destination);o.start(at);o.stop(at+len+.02)}
+  function hiss(at,len,vol){const b=ac.createBuffer(1,Math.floor(ac.sampleRate*len),ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;const s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;g.gain.setValueAtTime(vol,at);g.gain.exponentialRampToValueAtTime(.0001,at+len);s.connect(g).connect(ac.destination);s.start(at)}
+  function sfx(kind,k){
+    if(!snd||!ac)return;const n=ac.currentTime,r=[0,5,7,3,10][k]||0;
+    if(kind==='start'){[0,4,7,12,16,19,24].forEach((s,i)=>tone(s,n+i*.06,.18,.04));[0,7,12].forEach(s=>tone(s-12,n+.45,1.4,.035,'triangle'))}
+    else if(kind==='insert'){tone(-24,n,.08,.08);hiss(n+.02,.06,.05);tone(-17,n+.1,.1,.06)}
+    else if(kind==='noise'){hiss(n,.32,.035)}
+    else if(kind==='open'){[0,4,7,12].forEach((s,i)=>tone(s+r,n+i*.07,.15,.04));[0,7].forEach(s=>tone(s+r-12,n+.28,1.1,.03,'triangle'))}
+    else if(kind==='eject'){tone(7,n,.06,.04);tone(0,n+.07,.09,.04)}
+    else if(kind==='clear'){[0,4,7,12,7,12,16,19,24].forEach((s,i)=>tone(s,n+i*.09,.14,.045));[0,4,7,12].forEach(s=>tone(s,n+.85,1.2,.03,'triangle'))}
+    else if(kind==='hover'){tone(12+[0,2,4,7,9][k],n,.06,.025)}
+  }
+  const sndL=document.getElementById('sndL');
+  function toggleSnd(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();snd=!snd;sndL.textContent=snd?'音 ON':'音 OFF';sndBtn.setAttribute('aria-pressed',snd);if(snd)sfx('start')}catch(e){sndL.textContent='音 非対応'}}
+  sndBtn.addEventListener('click',toggleSnd);
+
+  // ── 状態：0 起動画面 → 1 カセット選択 → 2 差し込み中 → 3 中身
+  let state=0,sel=-1,timer=0;
+  const hint=document.getElementById('hint'),panel=document.getElementById('panel'),ptitle=document.getElementById('ptitle');
+  const HINT=['画面をタップしてスタート','カセットをえらんでね','',''];
+  const nowS=()=>performance.now()/1000;
+  function setHint(s){hint.textContent=HINT[s];hint.style.opacity=HINT[s]?1:0}
+  function showSec(p){if(p===4){const f=document.getElementById('cf');f.hidden=false;f.closest('section').classList.remove('done');document.getElementById('cfDone').hidden=true}
+    panel.querySelectorAll('section').forEach(e=>e.hidden=+e.dataset.p!==p);document.getElementById('pbody').scrollTop=0;
+    const s=SEC[p];ptitle.innerHTML=s?`${s.k} <i>／</i> ${s.j}`:'ABOUT <i>／</i> VOICE GUNDAN'}
+  function openPanel(){panel.classList.add('on');panel.setAttribute('aria-hidden','false')}
+  function toMenu(){clearTimeout(timer);if(sel>=0)sfx('eject');state=1;sel=-1;mode='menu';modeT=nowS();panel.classList.remove('on');panel.setAttribute('aria-hidden','true');setHint(1)}
+  function pick(k){
+    clearTimeout(timer);if(state===3&&sel===k)return;
+    state=2;sel=k;setHint(2);panel.classList.remove('on');sfx('insert',k);
+    timer=setTimeout(()=>{mode='sec';secK=k;modeT=nowS();sfx('noise');
+      timer=setTimeout(()=>{state=3;showSec(k);openPanel();sfx('open',k)},reduce?100:650)},reduce?50:720);
+  }
+  function openAbout(){clearTimeout(timer);state=3;sel=-1;mode='sec';secK=7;modeT=nowS();setHint(3);sfx('noise');showSec(7);openPanel()}
+  function power(){state=1;mode='title';modeT=nowS();setHint(1);sfx('start');timer=setTimeout(()=>{if(mode==='title'){mode='menu';modeT=nowS()}},2200)}
+
+  const ray=new THREE.Raycaster(),mp=new THREE.Vector2();let hovK=-1;
+  function hitAt(e){mp.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mp,camera);
+    const h=ray.intersectObjects(carts.map(c=>c.g),true)[0];if(h)return h.object.userData.k;
+    if(ray.intersectObject(knobs[1],true).length)return 'knob';
+    return ray.intersectObject(tv,true).length?'tv':-1}
+  cvs.addEventListener('click',e=>{
+    if(state===0)return power();
+    const h=hitAt(e);
+    if(typeof h==='number'&&h>=0)return pick(h);
+    if(h==='knob')return toggleSnd();
+    if(h==='tv'&&state!==2)return openAbout();
+    if(state===3)toMenu();
+  });
+  cvs.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||state===0)return;const h=hitAt(e),k=typeof h==='number'?h:-1;if(k!==hovK){hovK=k;if(k>=0&&k!==sel)sfx('hover',k)}cvs.style.cursor=h===-1?'default':'pointer'});
+  cvs.addEventListener('pointerleave',()=>{hovK=-1});
+  const mouse={x:0,y:0};addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mouse.x=e.clientX/innerWidth*2-1;mouse.y=e.clientY/innerHeight*2-1}});
+  document.getElementById('close').addEventListener('click',toMenu);
+  document.getElementById('home').addEventListener('click',()=>{if(state===0)power();else toMenu()});
+  document.getElementById('about').addEventListener('click',openAbout);
+  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.go)));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&state===3)toMenu();if((e.key==='Enter'||e.key===' ')&&state===0)power();if(state>0&&e.key>='1'&&e.key<='5'&&!e.target.closest('input,textarea,select'))pick(+e.key-1)});
+
+  // ── 中身
+  const e2=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const REL=[
+    {j:'lg',t:'IMAGE LG',ty:'5th Album',d:'2025.10.25',u:'https://lnk.to/imagelg',tl:['villain','REACH','MAKOA','Artist','Letter','Ray','will','NOX','RUM']},
+    {j:'hist',t:'HISTORY',ty:'1st Mini Album',d:'2023.03.25',u:'https://linkco.re/Dc4vZhta',tl:[]},
+    {j:'ex',t:'IMAGE EX',ty:'4th Album',d:'2022.04.15',u:'https://linkco.re/HVT5q1Dq?lang=ja',tl:[]},
+    {j:'ap',t:'IMAGE AP',ty:'3rd Album',d:'2021.05.15',u:'https://www.tunecore.co.jp/artists/voicegundan',tl:['双翼','W','忘却','&','MemoRe:','N','OCTN','TALOS','残像','MESSAGE','WALK','劣等乙女日記']}
+  ];
+  document.getElementById('rlGrid').innerHTML=REL.map((r,i)=>`<div class="rc"><a class="jk" href="${e2(r.u)}" target="_blank" rel="noopener" aria-label="${e2(r.t)}を聴く"><img src="img/${r.j}.jpg" alt="voice軍団「${e2(r.t)}」ジャケット" loading="lazy" decoding="async"></a><span class="dot">${e2(r.ty)} · ${e2(r.d)}</span><span class="tt">${e2(r.t)}</span><span class="lk"><a href="${e2(r.u)}" target="_blank" rel="noopener">聴く ↗</a>${r.tl.length?`<button data-tl="${i}" aria-expanded="false">収録曲</button>`:''}</span>${r.tl.length?`<ol class="tl" id="tl${i}" hidden>${r.tl.map(s=>`<li>${e2(s)}</li>`).join('')}</ol>`:''}</div>`).join('');
+  document.getElementById('rlGrid').addEventListener('click',e=>{const b=e.target.closest('[data-tl]');if(!b)return;const l=document.getElementById('tl'+b.dataset.tl),o=l.hidden;l.hidden=!o;b.setAttribute('aria-expanded',o)});
+  const VID=[['SYYTDg_WvCU','5th Album「IMAGE LG」Trailer','アルバム'],['5H3ACz-Bf5g','New Song','オリジナル'],['BUckqCBbjC8','NIKKE DORODORA ODORO','勝利の女神：NIKKE'],['8asIs-Vl0ls','エヴニアカタブラ','PHILIPS EVNIA'],['wUCrLiYe-rI','4th Album「IMAGE EX」','アルバム'],['kHHJ9ktthjc','フレキシブルダンサー','荒野行動'],['oNXoWKkhPvc','何しに来譚','APEX 替え歌'],['TljSnDMdiBU','残業参加','APEX 替え歌'],['W3Iy9dpifqc','アッシュじゃん','APEX 替え歌']];
+  document.getElementById('vGrid').innerHTML=VID.map((v,i)=>`<a class="vc" href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/${v[0]}/mqdefault.jpg" alt="" loading="lazy" decoding="async"><i>CH ${String(i+1).padStart(2,'0')}</i></span><b>${e2(v[1])}</b><span>${e2(v[2])}</span></a>`).join('');
+  const CREW=[['ちゃんみつ','https://twitter.com/danchosenpai'],['むぅあ','https://twitter.com/muuu_53'],['いおり','https://twitter.com/ykmcy12'],['ossy','https://x.com/Ossy_v_m'],['昼ラン','https://x.com/hiruyasumirun'],['396','https://x.com/MIKL396'],['.inq','https://x.com/_inQ__'],['Massa','https://twitter.com/MassaVoice'],['天伽','https://x.com/tenka_voice_'],['ろず','https://x.com/voice_roz']];
+  document.getElementById('crew').innerHTML=CREW.map((c,i)=>`<li><a href="${e2(c[1])}" target="_blank" rel="noopener"><span>PLAYER ${i+1}</span><b>${e2(c[0])}</b><em>X ↗</em></a></li>`).join('');
+  // 送信：メールアプリを開かず、Web3Forms 経由で info@asoviva.online に直接届く（鍵は公開してよい種類）
+  const cf=document.getElementById('cf'),cfBtn=cf.querySelector('button[type=submit]');
+  cf.addEventListener('submit',async e=>{
+    e.preventDefault();const v=id=>document.getElementById(id).value.trim(),err=document.getElementById('cfErr');
+    if(!v('cfName')||!v('cfMail')||!v('cfBody'))return err.textContent='担当者名・メールアドレス・内容を入力してください';
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('cfMail')))return err.textContent='メールアドレスの形を確認してください';
+    err.textContent='';cfBtn.disabled=true;cfBtn.textContent='送信中…';mode='send';modeT=nowS();
+    try{
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({access_key:'ac3a15d1-0d0f-466b-9472-822a6b2dc42d',subject:'【voice軍団 ご依頼】'+v('cfTo')+(v('cfCo')?' / '+v('cfCo'):''),from_name:'voice軍団 公式サイト',replyto:v('cfMail'),botcheck:v('cfHp'),
+          'ご依頼の種類':v('cfTo'),'会社名':v('cfCo')||'—','担当者名':v('cfName'),'メールアドレス':v('cfMail'),'内容':v('cfBody')})});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok||j.success===false||j.success==='false')throw new Error(j.message||r.status);
+      document.getElementById('cfRes').innerHTML=[['ご依頼の種類',v('cfTo')],['会社名',v('cfCo')||'—'],['担当者名',v('cfName')]].map(a=>`<li><b>${e2(a[0])}</b>${e2(a[1])}</li>`).join('');
+      cf.hidden=true;cf.reset();cf.closest('section').classList.add('done');document.getElementById('cfDone').hidden=false;document.getElementById('pbody').scrollTop=0;
+      mode='clear';modeT=nowS();sfx('clear');
+    }catch(x){err.textContent='送信できませんでした。時間をおいて、もう一度お試しください。';mode='sec';modeT=nowS()-2}
+    cfBtn.disabled=false;cfBtn.textContent='送信する';
+  });
+  document.getElementById('cfBack').addEventListener('click',()=>{cf.hidden=false;cf.closest('section').classList.remove('done');document.getElementById('cfDone').hidden=true;toMenu()});
+
+  // ── 毎フレーム
+  const camBase=new THREE.Vector3();
+  function resize(){const pr=Math.min(devicePixelRatio||1,2);renderer.setPixelRatio(pr);renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();layout();world.updateMatrixWorld(true);carts.forEach(c=>{if(!c.init){c.g.position.copy(c.home);c.init=true}})}
+  addEventListener('resize',resize);resize();
+  camBase.copy(camFor(0));
+  const above=new THREE.Vector3(),inPos=new THREE.Vector3();
+  let last=performance.now(),scrT=0;boot.style.opacity=0;
+  setTimeout(()=>{if(mode==='off'){mode='title';modeT=nowS()}},500);
+  function frame(now){
+    const dt=Math.min(.05,(now-last)/1000);last=now;const T=now/1000;
+    camBase.lerp(camFor(state===2?1:state),1-Math.pow(.03,dt));
+    const par=state===1&&!reduce?1:0;
+    camera.position.set(camBase.x+mouse.x*.35*par,camBase.y-mouse.y*.2*par,camBase.z);
+    camera.lookAt(camBase.x,camBase.y,camBase.z-10);
+    carts.forEach(c=>{
+      const target=c.i===sel?1:0;c.ins+=(target-c.ins)*Math.min(1,dt*(target?3.2:4.5));
+      c.hov+=((c.i===hovK&&state!==0?1:0)-c.hov)*Math.min(1,dt*10);
+      const bob=reduce?0:Math.sin(T*1.4+c.ph)*.04;
+      above.set(SLOT.x,SLOT.y+1.5,SLOT.z);inPos.set(SLOT.x,SLOT.y+.22,SLOT.z);
+      const p=c.ins;
+      if(p<.62){const q=p/.62,e=q*q*(3-2*q);c.g.position.lerpVectors(c.home,above,e);c.g.position.y+=Math.sin(q*Math.PI)*.9+bob*(1-q)+c.hov*.25}
+      else{const q=(p-.62)/.38;c.g.position.lerpVectors(above,inPos,q*q)}
+      c.g.rotation.y=(1-p)*(reduce?0:Math.sin(T*.8+c.ph)*.12)+c.hov*.15*Math.sin(T*6);
+      c.g.rotation.z=(1-p)*(reduce?0:Math.sin(T*1.1+c.ph)*.04);
+    });
+    rods.forEach((r,i)=>r.rotation.z=(i?1:-1)*.48+(reduce?0:Math.sin(T*1.3+i)*.03));
+    knobs[0].rotation.y=state===3?1.2:0;knobs[1].rotation.y+=((snd?-1.6:0)-knobs[1].rotation.y)*Math.min(1,dt*8);
+    led.material.color.setHex(mode==='off'?0x333333:(state===2&&Math.floor(T*6)%2?C.mg:C.mint));
+    pled.material.color.setHex(sel>=0?C.mg:0x55504a);
+    if(now-scrT>40){scrT=now;drawScreen(now)}
+    renderer.render(scene,camera);requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+}
+</script>
+</body>
+</html>
