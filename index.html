@@ -152,7 +152,7 @@ section.done>.dot,section.done>h2,section.done>p{display:none}
     <h2>お知らせ</h2>
     <ul class="nl">
       <li><time>2025.10.25</time><b>「IMAGE LG」が iTunes トップアルバム J-Pop 23位にランクイン</b></li>
-      <li><time>2025.10.25</time><b>5th Album「IMAGE LG」<a href="https://lnk.to/imagelg" target="_blank" rel="noopener">リリース</a></b></li>
+      <li><time>2025.10.25</time><b>5th Album「IMAGE LG」<a href="https://asoviva.online/imagelg/" target="_blank" rel="noopener">リリース</a></b></li>
       <li><time>2025.01.30</time><b>voice軍団 再始動。新Crewを<a href="https://forms.gle/yiH9Hbi1hRriWkc88" target="_blank" rel="noopener">募集</a></b></li>
       <li><time>2022.08.02</time><b>音楽WEBメディア muevo にてインタビュー記事が公開</b></li>
       <li><time>2022.04.15</time><b>「IMAGE EX」が iTunes トップアルバム J-Pop 28位にランクイン</b></li>
@@ -460,10 +460,10 @@ async function start(){
   // ── 中身
   const e2=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const REL=[
-    {j:'lg',t:'IMAGE LG',ty:'5th Album',d:'2025.10.25',u:'https://lnk.to/imagelg',tl:['villain','REACH','MAKOA','Artist','Letter','Ray','will','NOX','RUM']},
+    {j:'lg',t:'IMAGE LG',ty:'5th Album',d:'2025.10.25',u:'https://asoviva.online/imagelg/',tl:['villain','REACH','MAKOA','Artist','Letter','Ray','will','NOX','RUM']},
     {j:'hist',t:'HISTORY',ty:'1st Mini Album',d:'2023.03.25',u:'https://linkco.re/Dc4vZhta',tl:[]},
-    {j:'ex',t:'IMAGE EX',ty:'4th Album',d:'2022.04.15',u:'https://linkco.re/HVT5q1Dq?lang=ja',tl:[]},
-    {j:'ap',t:'IMAGE AP',ty:'3rd Album',d:'2021.05.15',u:'https://www.tunecore.co.jp/artists/voicegundan',tl:['双翼','W','忘却','&','MemoRe:','N','OCTN','TALOS','残像','MESSAGE','WALK','劣等乙女日記']}
+    {j:'ex',t:'IMAGE EX',ty:'4th Album',d:'2022.04.15',u:'https://asoviva.online/imageex/',tl:[]},
+    {j:'ap',t:'IMAGE AP',ty:'3rd Album',d:'2021.05.15',u:'https://asoviva.online/imageap/',tl:['双翼','W','忘却','&','MemoRe:','N','OCTN','TALOS','残像','MESSAGE','WALK','劣等乙女日記']}
   ];
   document.getElementById('rlGrid').innerHTML=REL.map((r,i)=>`<div class="rc"><a class="jk" href="${e2(r.u)}" target="_blank" rel="noopener" aria-label="${e2(r.t)}を聴く"><img src="img/${r.j}.jpg" alt="voice軍団「${e2(r.t)}」ジャケット" loading="lazy" decoding="async"></a><span class="dot">${e2(r.ty)} · ${e2(r.d)}</span><span class="tt">${e2(r.t)}</span><span class="lk"><a href="${e2(r.u)}" target="_blank" rel="noopener">聴く ↗</a>${r.tl.length?`<button data-tl="${i}" aria-expanded="false">収録曲</button>`:''}</span>${r.tl.length?`<ol class="tl" id="tl${i}" hidden>${r.tl.map(s=>`<li>${e2(s)}</li>`).join('')}</ol>`:''}</div>`).join('');
   document.getElementById('rlGrid').addEventListener('click',e=>{const b=e.target.closest('[data-tl]');if(!b)return;const l=document.getElementById('tl'+b.dataset.tl),o=l.hidden;l.hidden=!o;b.setAttribute('aria-expanded',o)});
